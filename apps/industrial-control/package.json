@@ -30,7 +30,7 @@
     "axios": "^1.16.1",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
-    "express": "^4.22.2",
+    "express": "^5.2.1",
     "express-session": "^1.17.3",
     "firebase": "^12.12.1",
     "http-proxy-middleware": "^4.0.0",
